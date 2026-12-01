@@ -4,7 +4,7 @@
   <h3>Desenvolvedor Full-Stack · Backend · Automação, Integrações &amp; Agentes de Voz</h3>
   <br>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=22&duration=3200&pause=1100&color=F97316&center=true&vCenter=true&width=680&lines=Fogueira+acesa+em+S%C3%A3o+Paulo;Backend+%C2%B7+Java+%C2%B7+Python+%C2%B7+Node.js;Agentes+de+voz+para+atendimento+de+alto+volume;Investiga%C3%A7%C3%A3o+de+falhas%3A+de+dias+para+horas" alt="Fogueira acesa em São Paulo · Backend · Java · Python · Node.js · Agentes de voz para atendimento de alto volume · Investigação de falhas: de dias para horas" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=22&duration=3200&pause=1100&color=F97316&center=true&vCenter=true&width=680&lines=Fogueira+acesa+em+S%C3%A3o+Paulo;Backend+%C2%B7+Java+%C2%B7+Python+%C2%B7+PHP+%C2%B7+Node.js;Agentes+de+voz+para+atendimento+de+alto+volume;Investiga%C3%A7%C3%A3o+de+falhas%3A+de+dias+para+horas" alt="Fogueira acesa em São Paulo · Backend · Java · Python · PHP · Node.js · Agentes de voz para atendimento de alto volume · Investigação de falhas: de dias para horas" />
   </a>
 </div>
 
@@ -30,14 +30,14 @@
 <p align="center"><i>"Eu não desisto até aprender os padrões do boss."</i></p>
 <p align="center">Sou <b>desenvolvedor full-stack com foco em backend</b>: automação, integrações e sistemas que lidam com dinheiro de verdade.</p>
 <p align="center">Na <b>TechIA Solutions</b>, construo <b>agentes virtuais de voz</b> receptivos e ativos para atendimento de alto volume em serviços financeiros e varejo: fluxo conversacional, integrações REST que identificam o cliente e registram acordos em tempo real e, quando algo falha, a investigação pelo log e pelo banco até a causa. Sou responsável técnico por uma conta que começou como prova de conceito e hoje sustenta <b>quatro operações em produção</b>, com <b>mais de 150 agentes</b> construídos por mim.</p>
-<p align="center">Fora do expediente, mantenho <b>cinco produtos autorais</b> sob a marca LMTools, três deles no ar, em Java/Spring Boot, Node/TypeScript, Python e React.</p>
+<p align="center">Fora do expediente, mantenho <b>cinco produtos autorais</b> sob a marca LMTools, três deles no ar, e o <b>Lastro</b>, um sistema em Laravel com código público. Trabalho com Java/Spring Boot, Python, PHP/Laravel, Node/TypeScript e React.</p>
 <p align="center"><b>🔥 Fogueira:</b> São Paulo, SP 🇧🇷</p>
 
 <h2 align="center">🎒 INVENTÁRIO</h2>
 <div align="center">
   <p>
     <b>🗡️ Armas principais (Backend):</b><br>
-    <kbd>☕ Java 17</kbd> <kbd>🍃 Spring Boot</kbd> <kbd>🐍 Python</kbd> <kbd>⚡ FastAPI</kbd> <kbd>🟢 Node.js</kbd> <kbd>📘 TypeScript</kbd>
+    <kbd>☕ Java 17</kbd> <kbd>🍃 Spring Boot</kbd> <kbd>🐍 Python</kbd> <kbd>⚡ FastAPI</kbd> <kbd>🟣 PHP</kbd> <kbd>🔺 Laravel</kbd> <kbd>🟢 Node.js</kbd> <kbd>📘 TypeScript</kbd>
   </p>
   <p>
     <b>🛡️ Armadura (Front, Desktop &amp; Mobile):</b><br>
@@ -49,11 +49,11 @@
   </p>
   <p>
     <b>📜 Feitiços (Automação &amp; Qualidade):</b><br>
-    <kbd>⚙️ n8n</kbd> <kbd>🎙️ Agentes de voz</kbd> <kbd>🐋 Docker</kbd> <kbd>🔁 GitHub Actions</kbd> <kbd>🧪 Testcontainers</kbd> <kbd>🎭 Playwright</kbd> <kbd>🌲 Cypress</kbd>
+    <kbd>⚙️ n8n</kbd> <kbd>🎙️ Agentes de voz</kbd> <kbd>🐋 Docker</kbd> <kbd>🔁 GitHub Actions</kbd> <kbd>🧪 Testcontainers</kbd> <kbd>🧪 Pest</kbd> <kbd>🎭 Playwright</kbd> <kbd>🌲 Cypress</kbd>
   </p>
   <br>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,nodejs,ts,react,tailwind,electron,kotlin,postgres,mysql,mongodb,redis,supabase,docker,githubactions,linux&perline=9" alt="Java, Spring, Python, FastAPI, Node.js, TypeScript, React, Tailwind, Electron, Kotlin, PostgreSQL, MySQL, MongoDB, Redis, Supabase, Docker, GitHub Actions, Linux" />
+    <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,php,laravel,nodejs,ts,react,tailwind,electron,kotlin,postgres,mysql,mongodb,redis,supabase,docker,githubactions,linux&perline=9" alt="Java, Spring, Python, FastAPI, PHP, Laravel, Node.js, TypeScript, React, Tailwind, Electron, Kotlin, PostgreSQL, MySQL, MongoDB, Redis, Supabase, Docker, GitHub Actions, Linux" />
   </a>
 </div>
 
@@ -69,6 +69,17 @@
       <p align="left">🔒 Ferramenta interna do meu trabalho: sem código, print ou dado da empresa aqui.</p>
     </td>
     <td width="50%" align="center">
+      <h3>📚 LASTRO</h3>
+      <p><i>Controle de horas complementares · código público</i></p>
+      <hr>
+      <p align="left">O aluno envia a atividade com o comprovante, a coordenação valida ou rejeita com o comprovante à vista, e o progresso respeita o <b>teto de horas de cada categoria</b>. Duas decisões simultâneas sobre o mesmo envio nunca valem as duas: a decisão é uma escrita condicional sobre o registro ainda pendente.</p>
+      <p align="left">🛠️ <kbd>PHP 8.4</kbd> <kbd>Laravel 13</kbd> <kbd>Inertia</kbd> <kbd>React 19</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind 4</kbd></p>
+      <p align="left">🧪 122 testes Pest, 41 Vitest, PHPStan nível 7 e fumaça de navegador com Playwright</p>
+      <p align="left">💻 <a href="https://github.com/maicuu/lastro"><b>Código</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <h3>🍽️ CHISPA GESTÃO</h3>
       <p><i>ERP multi-tenant para food service, com delivery · em produção</i></p>
       <hr>
@@ -76,8 +87,6 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostgreSQL</kbd> <kbd>React 19</kbd> <kbd>Electron</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-chispa-gestao"><b>Case study</b></a> &nbsp;·&nbsp; 🌐 <a href="https://lmtools.com.br/"><b>No ar</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>💈 AGENDAFÁCIL</h3>
       <p><i>Agendamento white-label multi-tenant · em produção</i></p>
@@ -86,6 +95,8 @@
       <p align="left">🛠️ <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>MongoDB</kbd> <kbd>OAuth2</kbd> <kbd>Mercado Pago</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-agendafacil"><b>Case study</b></a> &nbsp;·&nbsp; 🌐 <a href="https://agendafacilbarber.com/belezapura"><b>No ar</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>🐂 METABOI</h3>
       <p><i>SaaS de gestão pecuária · no ar</i></p>
@@ -94,8 +105,6 @@
       <p align="left">🛠️ <kbd>Node.js</kbd> <kbd>TypeScript</kbd> <kbd>Supabase</kbd> <kbd>React</kbd></p>
       <p align="left">🌐 <a href="https://app.lmtools.com.br/"><b>No ar</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>🗺️ LOTEGEST</h3>
       <p><i>Gestão de loteamentos com mapa georreferenciado · em homologação</i></p>
@@ -104,6 +113,8 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostGIS</kbd> <kbd>Python</kbd> <kbd>FastAPI</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-lotegest"><b>Case study</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>💅 GLAMFLOW</h3>
       <p><i>SaaS multi-tenant para salões · em desenvolvimento</i></p>
@@ -112,8 +123,6 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostgreSQL</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-glamflow"><b>Case study</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>🪦 CHISPA</h3>
       <p><i>Primeira versão do delivery · encerrado, incorporado ao Chispa Gestão</i></p>
@@ -122,6 +131,8 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostGIS</kbd> <kbd>Kotlin</kbd> <kbd>Jetpack Compose</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-chispa"><b>Case study</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>🏆 TROFÉUS</h3>
       <p><i>Conquistas &amp; certificações</i></p>
@@ -135,6 +146,7 @@
         ✔️ Inglês <b>C1</b>
       </p>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -151,7 +163,7 @@
 <p align="center"><i>"I don't quit until I learn the boss's patterns."</i></p>
 <p align="center">I'm a <b>full-stack developer with a backend focus</b>: automation, integrations and systems that handle real money.</p>
 <p align="center">At <b>TechIA Solutions</b> I build inbound and outbound <b>voice agents</b> for high-volume customer contact in financial services and retail: conversational flows, REST integrations that identify the customer and record payment agreements in real time and, when something fails, tracing it through the log and the database to the root cause. I'm the technical owner of an account that started as a proof of concept and now runs <b>four operations in production</b>, with <b>more than 150 agents</b> built by me.</p>
-<p align="center">Outside work I maintain <b>five self-built products</b> under the LMTools brand, three of them live, in Java/Spring Boot, Node/TypeScript, Python and React.</p>
+<p align="center">Outside work I maintain <b>five self-built products</b> under the LMTools brand, three of them live, plus <b>Lastro</b>, a Laravel system with public source code. I work with Java/Spring Boot, Python, PHP/Laravel, Node/TypeScript and React.</p>
 <p align="center"><b>🔥 Bonfire:</b> São Paulo, Brazil 🇧🇷</p>
 
 <h2 align="center">⚔️ BOSSES FELLED</h2>
@@ -166,6 +178,17 @@
       <p align="left">🔒 An internal tool at my job: no code, screenshots or company data here.</p>
     </td>
     <td width="50%" align="center">
+      <h3>📚 LASTRO</h3>
+      <p><i>Complementary-hours tracking · public source code</i></p>
+      <hr>
+      <p align="left">Students submit each activity with its proof, the course coordinator approves or rejects it with the proof on screen, and progress respects each category's <b>hour cap</b>. Two simultaneous decisions on the same submission can never both win: the decision is a conditional write on the still-pending record.</p>
+      <p align="left">🛠️ <kbd>PHP 8.4</kbd> <kbd>Laravel 13</kbd> <kbd>Inertia</kbd> <kbd>React 19</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind 4</kbd></p>
+      <p align="left">🧪 122 Pest tests, 41 Vitest tests, PHPStan level 7 and a Playwright browser smoke suite</p>
+      <p align="left">💻 <a href="https://github.com/maicuu/lastro"><b>Source code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <h3>🍽️ CHISPA GESTÃO</h3>
       <p><i>Multi-tenant food-service ERP with delivery · in production</i></p>
       <hr>
@@ -173,8 +196,6 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostgreSQL</kbd> <kbd>React 19</kbd> <kbd>Electron</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-chispa-gestao"><b>Case study</b></a> &nbsp;·&nbsp; 🌐 <a href="https://lmtools.com.br/"><b>Live</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>💈 AGENDAFÁCIL</h3>
       <p><i>White-label multi-tenant scheduling · in production</i></p>
@@ -183,6 +204,8 @@
       <p align="left">🛠️ <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>MongoDB</kbd> <kbd>OAuth2</kbd> <kbd>Mercado Pago</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-agendafacil"><b>Case study</b></a> &nbsp;·&nbsp; 🌐 <a href="https://agendafacilbarber.com/belezapura"><b>Live</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>🐂 METABOI</h3>
       <p><i>Livestock-management SaaS · live</i></p>
@@ -191,8 +214,6 @@
       <p align="left">🛠️ <kbd>Node.js</kbd> <kbd>TypeScript</kbd> <kbd>Supabase</kbd> <kbd>React</kbd></p>
       <p align="left">🌐 <a href="https://app.lmtools.com.br/"><b>Live</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>🗺️ LOTEGEST</h3>
       <p><i>Land-subdivision management with a georeferenced map · in acceptance testing</i></p>
@@ -201,6 +222,8 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostGIS</kbd> <kbd>Python</kbd> <kbd>FastAPI</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-lotegest"><b>Case study</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>💅 GLAMFLOW</h3>
       <p><i>Multi-tenant salon SaaS · in development</i></p>
@@ -209,8 +232,6 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostgreSQL</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-glamflow"><b>Case study</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <h3>🪦 CHISPA</h3>
       <p><i>First version of the delivery product · discontinued, folded into Chispa Gestão</i></p>
@@ -219,6 +240,8 @@
       <p align="left">🛠️ <kbd>Java 17</kbd> <kbd>Spring Boot</kbd> <kbd>PostGIS</kbd> <kbd>Kotlin</kbd> <kbd>Jetpack Compose</kbd></p>
       <p align="left">📄 <a href="https://github.com/maicuu/case-study-chispa"><b>Case study</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <h3>🏆 TROPHIES</h3>
       <p><i>Achievements &amp; certifications</i></p>
@@ -232,6 +255,7 @@
         ✔️ English <b>C1</b>
       </p>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
